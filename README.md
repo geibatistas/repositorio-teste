@@ -6,3 +6,6 @@
 2. Thymeleaf
 3. Java
 4. Maven
+
+## IDE 
+Eclipse
