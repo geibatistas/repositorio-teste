@@ -10,4 +10,4 @@
 ## IDE 
 Eclipse
 
-## Teste de autenticação SSh com a chave cadastrada
+## Teste de autenticação SSh com a chave cadastrada e tipo de autenticação modificada
